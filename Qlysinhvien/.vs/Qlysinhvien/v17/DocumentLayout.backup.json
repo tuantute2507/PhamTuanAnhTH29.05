@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{687DBC03-AC26-49CF-89FE-F3C877CEAB67}|Qlysinhvien\\Qlysinhvien.vbproj|C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\clsDataBaseAccess.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{687DBC03-AC26-49CF-89FE-F3C877CEAB67}|Qlysinhvien\\Qlysinhvien.vbproj|solutionrelative:Qlysinhvien\\clsDataBaseAccess.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{687DBC03-AC26-49CF-89FE-F3C877CEAB67}|Qlysinhvien\\Qlysinhvien.vbproj|C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\Form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{687DBC03-AC26-49CF-89FE-F3C877CEAB67}|Qlysinhvien\\Qlysinhvien.vbproj|solutionrelative:Qlysinhvien\\Form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{687DBC03-AC26-49CF-89FE-F3C877CEAB67}|Qlysinhvien\\Qlysinhvien.vbproj|C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\Form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{687DBC03-AC26-49CF-89FE-F3C877CEAB67}|Qlysinhvien\\Qlysinhvien.vbproj|solutionrelative:Qlysinhvien\\Form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{687DBC03-AC26-49CF-89FE-F3C877CEAB67}|Qlysinhvien\\Qlysinhvien.vbproj|c:\\users\\admin\\desktop\\do_an_vb\\qlysinhvien\\qlysinhvien\\sinhvien.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{687DBC03-AC26-49CF-89FE-F3C877CEAB67}|Qlysinhvien\\Qlysinhvien.vbproj|solutionrelative:qlysinhvien\\sinhvien.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{687DBC03-AC26-49CF-89FE-F3C877CEAB67}|Qlysinhvien\\Qlysinhvien.vbproj|C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\qlysinhvien\\sinhvien.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{687DBC03-AC26-49CF-89FE-F3C877CEAB67}|Qlysinhvien\\Qlysinhvien.vbproj|solutionrelative:qlysinhvien\\sinhvien.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "sinhvien.vb",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\sinhvien.vb",
+              "RelativeDocumentMoniker": "Qlysinhvien\\sinhvien.vb",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\sinhvien.vb",
+              "RelativeToolTip": "Qlysinhvien\\sinhvien.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T21:28:14.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\Form1.vb",
+              "RelativeDocumentMoniker": "Qlysinhvien\\Form1.vb",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\Form1.vb",
+              "RelativeToolTip": "Qlysinhvien\\Form1.vb",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAuwJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T19:07:19.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsDataBaseAccess.vb",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\clsDataBaseAccess.vb",
+              "RelativeDocumentMoniker": "Qlysinhvien\\clsDataBaseAccess.vb",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\clsDataBaseAccess.vb",
+              "RelativeToolTip": "Qlysinhvien\\clsDataBaseAccess.vb",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBUAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T19:05:59.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\Form1.vb",
+              "RelativeDocumentMoniker": "Qlysinhvien\\Form1.vb",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\Form1.vb [Design]",
+              "RelativeToolTip": "Qlysinhvien\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T18:12:37.996Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "sinhvien.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\sinhvien.vb",
+              "RelativeDocumentMoniker": "Qlysinhvien\\sinhvien.vb",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Do_an_VB\\Qlysinhvien\\Qlysinhvien\\sinhvien.vb [Design]",
+              "RelativeToolTip": "Qlysinhvien\\sinhvien.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T18:22:45.708Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
